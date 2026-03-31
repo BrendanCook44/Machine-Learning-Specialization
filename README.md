@@ -2,7 +2,7 @@
 
 This repository contains all projects & assignments associated with the completion of the Machine Learning Specialization offered by Stanford and DeepLearning.AI.
 
-For more information about the certification, visit the [Coursera course page](https://www.coursera.org/specializations/machine-learning-introduction).
+For more information about the specialization, visit the [Coursera course page](https://www.coursera.org/specializations/machine-learning-introduction).
 
 ## Contents
 - **Course 1: Supervised Machine Learning: Regression and Classification**
